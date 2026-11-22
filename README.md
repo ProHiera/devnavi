@@ -123,3 +123,9 @@ Copilot은 추가 비용이 없고, Gemini는 무료 사용량이 있어요. 하
 - ✅ **대신 해 주는 게 아니라, 할 수 있게 도와주는 것**
 
 [변경 기록](CHANGELOG.md) · [문제 신고](https://github.com/ProHiera/devnavi/issues) · MIT © 2026 hiera
+
+# DevNavi
+
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/ProHiera/badge.svg)](https://hub.xerj.org/contributors/ProHiera)
+
+> Copilot이 짜주는 코드, 그게 뭔지는 알아야 하잖아.
